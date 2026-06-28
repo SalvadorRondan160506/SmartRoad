@@ -1,0 +1,51 @@
+=== SMARTROAD - PROYECTO COMPLETO ===
+
+Intersecciones AVL ordenadas:
+Intersecci?n{id=10, nombre='Hospital', sem?foro=VERDE (40s)}
+Intersecci?n{id=20, nombre='Centro', sem?foro=ROJO (50s)}
+Intersecci?n{id=30, nombre='Universidad', sem?foro=AMARILLO (10s)}
+Intersecci?n{id=40, nombre='Aeropuerto', sem?foro=VERDE (35s)}
+Intersecci?n{id=50, nombre='Estaci?n Bomberos', sem?foro=ROJO (45s)}
+Intersecci?n{id=60, nombre='Parque Industrial', sem?foro=VERDE (30s)}
+Intersecci?n{id=70, nombre='Mall Central', sem?foro=ROJO (55s)}
+Intersecci?n{id=80, nombre='Terminal Terrestre', sem?foro=AMARILLO (15s)}
+
+Veh?culos BST ordenados por placa:
+Veh?culo{placa='AMB-911', tipo=AMBULANCIA, ubicaci?n=Hospital, km=0.00}
+Veh?culo{placa='BUS-451', tipo=BUS, ubicaci?n=Centro, km=0.00}
+Veh?culo{placa='FIR-101', tipo=BOMBEROS, ubicaci?n=Estaci?n Bomberos, km=0.00}
+Veh?culo{placa='POL-105', tipo=POLICIA, ubicaci?n=Centro, km=0.00}
+Veh?culo{placa='TAX-777', tipo=TAXI, ubicaci?n=Mall Central, km=0.00}
+Veh?culo{placa='V8A-123', tipo=PARTICULAR, ubicaci?n=Hospital, km=0.00}
+
+B?squeda por placa BUS-451:
+Veh?culo{placa='BUS-451', tipo=BUS, ubicaci?n=Centro, km=0.00}
+
+BFS desde Hospital:
+Hospital Centro Universidad Aeropuerto Mall Central Parque Industrial Terminal Terrestre 
+
+DFS desde Hospital:
+Hospital Centro Aeropuerto Universidad Parque Industrial Mall Central Terminal Terrestre 
+
+Ruta r?pida Hospital -> Aeropuerto:
+Hospital -> Universidad -> Aeropuerto | costo=30.40 minutos ajustados por congesti?n
+
+Ruta corta Hospital -> Aeropuerto:
+Hospital -> Centro -> Aeropuerto | costo=6.60 kil?metros
+
+Emergencia prioritaria atendida:
+Veh?culo{placa='AMB-911', tipo=AMBULANCIA, ubicaci?n=Hospital, km=0.00}
+
+Estad?sticas:
+Intersecciones: 8
+Veh?culos: 6
+V?as: 12
+Eventos: 2
+Tiempo promedio de v?as: 9.83 min
+
+Historial de eventos:
+Evento{1, CONGESTION, lugar=Centro, activo=true, fecha=2026-06-22 22:56, desc='Congesti?n alta cerca del Centro'}
+Evento{2, OBRA_VIAL, lugar=Mall Central, activo=true, fecha=2026-06-22 22:56, desc='Obras menores en zona comercial'}
+
+?ltima acci?n registrada en Stack:
+Emergencia atendida: AMB-911

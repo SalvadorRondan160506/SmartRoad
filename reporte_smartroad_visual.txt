@@ -1,0 +1,78 @@
+SMARTROAD - REPORTE DEL SISTEMA
+================================
+
+RESUMEN ESTADÍSTICO
+Intersecciones: 8
+Vehículos: 6
+Vías: 12
+Eventos: 2
+Tiempo promedio de vías: 9,83 min
+
+INTERSECCIONES AVL
+Intersección{id=10, nombre='Hospital', semáforo=VERDE (40s)}
+Intersección{id=20, nombre='Centro', semáforo=ROJO (50s)}
+Intersección{id=30, nombre='Universidad', semáforo=AMARILLO (10s)}
+Intersección{id=40, nombre='Aeropuerto', semáforo=VERDE (35s)}
+Intersección{id=50, nombre='Estación Bomberos', semáforo=ROJO (45s)}
+Intersección{id=60, nombre='Parque Industrial', semáforo=VERDE (30s)}
+Intersección{id=70, nombre='Mall Central', semáforo=ROJO (55s)}
+Intersección{id=80, nombre='Terminal Terrestre', semáforo=AMARILLO (15s)}
+
+VEHÍCULOS BST
+Vehículo{placa='AMB-911', tipo=AMBULANCIA, ubicación=Hospital, km=0,00}
+Vehículo{placa='BUS-451', tipo=BUS, ubicación=Centro, km=0,00}
+Vehículo{placa='FIR-101', tipo=BOMBEROS, ubicación=Estación Bomberos, km=0,00}
+Vehículo{placa='POL-105', tipo=POLICIA, ubicación=Centro, km=0,00}
+Vehículo{placa='TAX-777', tipo=TAXI, ubicación=Mall Central, km=0,00}
+Vehículo{placa='V8A-123', tipo=PARTICULAR, ubicación=Hospital, km=0,00}
+
+VÍAS DEL GRAFO
+Av. Emergencia: Estación Bomberos -> Centro [1.8 km, 6.0 min, congestión 2, habilitada]
+Ruta Rescate: Estación Bomberos -> Hospital [2.1 km, 5.0 min, congestión 1, habilitada]
+Av. Aviación: Centro -> Aeropuerto [4.2 km, 15.0 min, congestión 10, habilitada]
+Calle Los Álamos: Centro -> Universidad [2.0 km, 7.0 min, congestión 6, habilitada]
+Av. Comercial: Centro -> Mall Central [1.5 km, 6.0 min, congestión 10, habilitada]
+Av. Transporte: Mall Central -> Terminal Terrestre [2.2 km, 10.0 min, congestión 8, habilitada]
+Av. Salud: Hospital -> Centro [2.4 km, 8.0 min, congestión 3, habilitada]
+Av. Universitaria: Hospital -> Universidad [3.0 km, 9.0 min, congestión 2, habilitada]
+Vía Logística: Parque Industrial -> Aeropuerto [6.1 km, 16.0 min, congestión 3, habilitada]
+Vía Expresa Sur: Universidad -> Aeropuerto [5.5 km, 14.0 min, congestión 4, habilitada]
+Av. Tecnología: Universidad -> Parque Industrial [3.7 km, 10.0 min, congestión 5, habilitada]
+Carretera Aeropuerto: Terminal Terrestre -> Aeropuerto [4.8 km, 12.0 min, congestión 4, habilitada]
+
+EVENTOS LINKED LIST
+Evento{1, CONGESTION, lugar=Centro, activo=true, fecha=2026-06-28 14:47, desc='Congestión alta cerca del Centro'}
+Evento{2, OBRA_VIAL, lugar=Mall Central, activo=true, fecha=2026-06-28 14:47, desc='Obras menores en zona comercial'}
+
+ÚLTIMAS ACCIONES STACK
+Evento registrado: OBRA_VIAL en Mall Central
+Evento registrado: CONGESTION en Centro
+Vehículo encolado en semáforo: TAX-777
+Vehículo encolado en semáforo: BUS-451
+Vehículo encolado en semáforo: V8A-123
+Vehículo registrado: POL-105
+Vehículo registrado: FIR-101
+Vehículo registrado: AMB-911
+Vehículo registrado: BUS-451
+Vehículo registrado: TAX-777
+Vehículo registrado: V8A-123
+Vía registrada: Ruta Rescate
+Vía registrada: Vía Logística
+Vía registrada: Av. Tecnología
+Vía registrada: Carretera Aeropuerto
+Vía registrada: Av. Transporte
+Vía registrada: Av. Comercial
+Vía registrada: Calle Los Álamos
+Vía registrada: Av. Emergencia
+Vía registrada: Av. Aviación
+Vía registrada: Vía Expresa Sur
+Vía registrada: Av. Universitaria
+Vía registrada: Av. Salud
+Intersección registrada: Terminal Terrestre
+Intersección registrada: Mall Central
+Intersección registrada: Parque Industrial
+Intersección registrada: Estación Bomberos
+Intersección registrada: Aeropuerto
+Intersección registrada: Universidad
+Intersección registrada: Centro
+Intersección registrada: Hospital

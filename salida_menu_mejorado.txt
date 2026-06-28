@@ -1,0 +1,203 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+================================================================================
+                 SMARTROAD - SISTEMA INTELIGENTE DE TRAFICO
+             Algoritmos y Estructuras de Datos | Proyecto Final
+================================================================================
+Sistema cargado con datos iniciales de ciudad, vehiculos, vias y eventos.
+
+
+================================================================================
+RESUMEN ACTUAL  |  Intersecciones: 8  Vehiculos: 6  Vias: 12  Eventos: 2
+================================================================================
+  GESTION BASICA
+  1.  Listar intersecciones AVL
+  2.  Listar vehiculos BST
+  3.  Buscar vehiculo por placa
+  4.  Registrar vehiculo
+  5.  Actualizar ubicacion de vehiculo
+
+  RED VIAL Y EVENTOS
+  6.  Listar vias del grafo
+  7.  Actualizar congestion de una via
+  8.  Cerrar o abrir via
+  9.  Registrar evento de trafico
+
+  ALGORITMOS
+  10. Calcular ruta rapida con Dijkstra
+  11. Calcular ruta mas corta con Dijkstra
+  12. Recorrido BFS
+  13. Recorrido DFS
+
+  SIMULACION Y REPORTES
+  14. Atender cola de semaforo
+  15. Atender emergencia prioritaria
+  16. Ver estadisticas
+  17. Exportar reporte TXT
+  0.  Salir
+================================================================================
+Seleccione una opcion: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+================================================================================
+INTERSECCIONES REGISTRADAS - AVL TREE
+================================================================================
+ID    Nombre                    Semaforo          
+--------------------------------------------------------------------------------
+10    Hospital                  VERDE (40s)       
+20    Centro                    ROJO (50s)        
+30    Universidad               AMARILLO (10s)    
+40    Aeropuerto                VERDE (35s)       
+50    Estaci?n Bomberos         ROJO (45s)        
+60    Parque Industrial         VERDE (30s)       
+70    Mall Central              ROJO (55s)        
+80    Terminal Terrestre        AMARILLO (15s)    
+
+Nota tecnica: Ordenadas por ID mediante recorrido InOrder del arbol AVL.
+
+Presione ENTER para volver al menu...
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+================================================================================
+RESUMEN ACTUAL  |  Intersecciones: 8  Vehiculos: 6  Vias: 12  Eventos: 2
+================================================================================
+  GESTION BASICA
+  1.  Listar intersecciones AVL
+  2.  Listar vehiculos BST
+  3.  Buscar vehiculo por placa
+  4.  Registrar vehiculo
+  5.  Actualizar ubicacion de vehiculo
+
+  RED VIAL Y EVENTOS
+  6.  Listar vias del grafo
+  7.  Actualizar congestion de una via
+  8.  Cerrar o abrir via
+  9.  Registrar evento de trafico
+
+  ALGORITMOS
+  10. Calcular ruta rapida con Dijkstra
+  11. Calcular ruta mas corta con Dijkstra
+  12. Recorrido BFS
+  13. Recorrido DFS
+
+  SIMULACION Y REPORTES
+  14. Atender cola de semaforo
+  15. Atender emergencia prioritaria
+  16. Ver estadisticas
+  17. Exportar reporte TXT
+  0.  Salir
+================================================================================
+Seleccione una opcion: 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[OK] SmartRoad finalizado correctamente.
